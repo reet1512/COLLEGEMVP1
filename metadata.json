@@ -1,0 +1,7 @@
+{
+  "name": "College Notes MVP",
+  "description": "A digital notebook for students featuring AI-powered OCR text extraction.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

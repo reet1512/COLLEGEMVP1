@@ -1,5 +1,11 @@
 # College Notes MVP - Full Stack Application
 
+# AI-Powered College Notes Summarizer
+
+
+## Note
+Some API integrations may require refreshed configuration keys before full execution.
+
 A modern college notes application with AI-powered features, built with React, Express, and MongoDB.
 
 ## Features
